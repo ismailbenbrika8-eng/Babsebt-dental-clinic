@@ -1,6 +1,7 @@
 import React from "react";
 import { Sparkles } from "lucide-react";
 import { SiteCopy } from "../data/content";
+import aestheticSmileImg from "../assets/aesthetic-smile.jpg";
 
 interface AestheticBannerProps {
   t: SiteCopy;
@@ -43,7 +44,7 @@ export const AestheticBanner: React.FC<AestheticBannerProps> = ({
 
             <div className="relative h-60 sm:h-72 md:col-span-6 md:h-full md:min-h-[300px] lg:col-span-5">
               <img
-                src="./images/aesthetic-smile.jpg"
+                src={aestheticSmileImg}
                 alt={t.aesthetic.imageAlt}
                 className="h-full w-full object-cover object-center"
               />

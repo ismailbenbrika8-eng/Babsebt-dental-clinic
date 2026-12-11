@@ -1,6 +1,7 @@
 import React from "react";
 import { Calendar, Clock, ShieldCheck, Users } from "lucide-react";
 import { SiteCopy } from "../data/content";
+import sterileToolsImg from "../assets/sterile-tools.jpg";
 
 interface AboutSectionProps {
   t: SiteCopy;
@@ -25,7 +26,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
           <div className="lg:col-span-5">
             <div className="relative overflow-hidden rounded-3xl border border-[#c8e3f5] bg-[#e7f3fc] shadow-card">
               <img
-                src="./images/sterile-tools.jpg"
+                src={sterileToolsImg}
                 alt={t.about.imageAlt}
                 className="aspect-[4/3] w-full object-cover lg:aspect-[4/5]"
               />

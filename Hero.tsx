@@ -10,6 +10,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { CLINIC, SiteCopy } from "../data/content";
+import heroRoomImg from "../assets/hero-room.jpg";
 
 interface HeroProps {
   t: SiteCopy;
@@ -98,7 +99,7 @@ export const Hero: React.FC<HeroProps> = ({ t, onOpenBooking }) => {
           <div className="relative mx-auto w-full max-w-md lg:col-span-5 lg:max-w-none">
             <div className="relative overflow-hidden rounded-3xl border-2 border-white bg-[#e4f3fc] shadow-soft">
               <img
-                src="./images/hero-room.jpg"
+                src={heroRoomImg}
                 alt={t.hero.imageAlt}
                 className="aspect-[4/5] w-full object-cover object-center"
               />
@@ -125,7 +126,7 @@ export const Hero: React.FC<HeroProps> = ({ t, onOpenBooking }) => {
             </div>
 
             {/* Subtle top floating sterilization pill */}
-            <div className="float-b absolute -top-3 start-4 inline-flex items-center gap-2 rounded-2xl border border-[#c5e4f8] bg-white px-3.5 py-2 text-xs font-semibold text-[#0f2f49] shadow-card sm:start-auto sm:-start-5 sm:top-6">
+            <div className="float-b absolute top-3 start-3 inline-flex items-center gap-2 rounded-2xl border border-[#c5e4f8] bg-white/95 px-3.5 py-2 text-xs font-semibold text-[#0f2f49] shadow-card backdrop-blur-sm sm:-start-4 sm:top-6">
               <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#e5f4fe] text-[#2d92ce]">
                 <ShieldCheck className="h-4 w-4" />
               </span>

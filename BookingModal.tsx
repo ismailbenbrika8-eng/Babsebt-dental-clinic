@@ -82,7 +82,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
     if (name.trim().length < 2) {
       next.name = t.booking.errorName;
     }
-    if (digits.length < 10 || digits.length > 13) {
+    if (digits.length < 10 || digits.length > 14) {
       next.phone = t.booking.errorPhone;
     }
 

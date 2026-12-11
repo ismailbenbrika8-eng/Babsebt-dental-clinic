@@ -1,11 +1,10 @@
 import React, { useEffect, useState } from "react";
 import { Calendar, Clock, Globe, MapPin, Menu, Phone, X } from "lucide-react";
-import { CLINIC, Lang, SiteCopy } from "../data/content";
+import { CLINIC, SiteCopy } from "../data/content";
 import { ClinicLogo } from "./ClinicLogo";
 
 interface HeaderProps {
   t: SiteCopy;
-  lang: Lang;
   onToggleLang: () => void;
   onOpenBooking: (service?: string) => void;
 }
